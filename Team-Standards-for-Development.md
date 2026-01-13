@@ -17,10 +17,10 @@ _Owner: TBD | Last updated: 2026-01-09 | Status: Draft_
 - Decision capture: [Decision Log (short design notes)](<Decision Log (short design notes)>) and/or [Architecture Decision Records (ADRs)](<Architecture Decision Records (ADRs)>)
 
 ## Coding Standards
-- Languages & style guides: TBD
-- Formatting: TBD
+- Languages & style guides: JavaScript, JavaScript XML
+- Formatting: Prettier
 - Linting: TBD
-- Commenting & documentation: TBD
+- Commenting & documentation: Descriptive comments for each function
 - Static analysis: TBD
 
 ## Testing Plan & How to Run Tests
@@ -47,9 +47,9 @@ TBD
 ```
 
 ## Branching & Release
-- Branch model (e.g., trunk-based or GitFlow): TBD
-- Branch naming: TBD
-- Versioning/tagging: TBD
+- Branch model: GitFlow
+- Branch naming: Feature Branches
+- Versioning/tagging: MAJOR.MINOR.PATCH, GitTags
 - Release checklist:
   - [ ] Build
   - [ ] Lint/format
@@ -58,10 +58,10 @@ TBD
   - [ ] Release notes updated
 
 ## Coding Review
-- PR required: TBD
-- Required approvals: TBD
+- PR required: Yes
+- Required approvals: Yes
 - Review checklist: correctness, tests, security, maintainability
-- When pair-programming is used: TBD
+- When pair-programming is used: Complex features
 
 ## CI/CD
 - Pipeline triggers: TBD
