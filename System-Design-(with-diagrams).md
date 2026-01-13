@@ -35,8 +35,9 @@ Use a simple diagram that communicates the main parts and how they talk.
 
 
 ## Key assumptions
-- TBD
-- TBD
+- AI features are optional enhancements. Core feature such as navigation, manual lists, and basic community viewing remain usable without AI
+- The team will prioritize stability and persistence over advanced personalization (budget, moderation, comments) for Alpha.
+
 
 ## Notes for diagrams, images, and rich docs
 - Prefer simple diagrams over dense architecture pictures; link to the full design doc if needed.
