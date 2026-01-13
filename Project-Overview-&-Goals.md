@@ -12,10 +12,11 @@ _Owner: TBD | Last updated: 2026-01-09 | Status: Draft_
 - This application is designed to help users discover healthy, affordable food options from local stores. By using large language models (LLMs), Foodable provides detailed nutritional information and AI-assisted recommendations to simplify meal planning and grocery shopping. The platform encourages both personal wellness and community engagement through recipe sharing, grocery list management, and social features that connect food enthusiasts.
 
 ### What success looks like
-- The purpose of this application is to create joy and simplicity for users wanting a healthier eating lifestyle.
+- Foodable is successful when users can log in, search for food items, understand their nutritional value through AI-generated summaries, and create grocery lists that persist across sessions. A successful system supports authenticated user workflows end-to-end, provides clear and reliable information, and enables basic community interaction without errors or data loss.
 
 ## Short demo checklist
-- [ ] TBD
-- [ ] TBD
-- [ ] TBD
+- User can create an account and log in
+- User can search for food items and view AI-generated nutritional summaries
+- User can create, save, and reload grocery lists
+- User data persists across selections
 
