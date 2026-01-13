@@ -11,32 +11,33 @@ _Owner: TBD | Last updated: 2026-01-09 | Status: Draft_
 ## Coding Standards
 - Languages & style guides: JavaScript, JavaScript XML
 - Formatting: Prettier
-- Linting: TBD
+- Linting: ESLint (planned; initial setup may be deferred) 
 - Commenting & documentation: Descriptive comments for each function
-- Static analysis: TBD
+- Static analysis: Basic linting planned; advanced static analysis out of scope for early sprints
 
 ## Testing Plan & How to Run Tests
 ### What we test
-- Unit tests: TBD
-- Integration tests: TBD
-- Manual checks / smoke tests: TBD
+- Unit tests: Planned for core backend logic and utilities
+- Integration tests: Planned for API routes and database interactions
+- Manual checks / smoke tests: Required for all major user flows before demo or release
 
 ### Test data
-- Seed data strategy: TBD
-- Fixtures strategy: TBD
-- Sensitive data policy: TBD
+- Seed data strategy: Simple seed scripts for development and testing
+- Fixtures strategy: Lightweight mock data where applicable
+- Sensitive data policy: No real user credentials or secrets committed to the repository
 
 ### How to run tests
 ```bash
 # unit
-TBD
+npm test
 
 # integration
-TBD
+npm run test:integration
 
 # full suite
-TBD
+npm run test:all
 ```
+(Exact commands may evolve as the testing framework is finalized.)
 
 ## Branching & Release
 - Branch model: GitFlow
@@ -51,13 +52,13 @@ TBD
 
 ## Coding Review
 - PR required: Yes
-- Required approvals: Yes
+- Required approvals: Yes (At least one team member)
 - Review checklist: correctness, tests, security, maintainability
 - When pair-programming is used: Complex features
 
 ## CI/CD
-- Pipeline triggers: TBD
+- Pipeline triggers: Pull requests and merges to main
 - Stages: build → lint → test → package → deploy (if any)
 - Environments: dev/staging/prod (if any)
-- Ownership: TBD
+- Ownership: Shared responsibility across the development team
 
