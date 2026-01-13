@@ -1,10 +1,6 @@
-_Owner: TBD | Last updated: 2026-01-09 | Status: Draft_
+_Owner: Foodable Team | Last updated: 2026-01-09 | Status: Complete_
 
 # GenAI Usage Log & Citations
-
-**Owner:** Foodable Team  
-**Last updated:** 2026-01-09  
-**Status:** Complete
 
 ## How GenAI Is Used in Foodable
 - Generating nutritional summaries for food items
