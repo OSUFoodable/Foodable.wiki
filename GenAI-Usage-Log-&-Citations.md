@@ -2,7 +2,6 @@ _Owner: TBD | Last updated: 2026-01-09 | Status: Draft_
 
 # GenAI Usage Log & Citations
 
-## Purpose
 
 ## How GenAI Is Used in Foodable
 - Generating nutritional summaries for food items
