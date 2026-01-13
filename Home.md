@@ -22,12 +22,6 @@ _Owner: TBD | Last updated: 2026-01-09 | Status: Draft_
 </table>
 
 ## Learn More
-# Navigation
-
-## Start Here
-- [Home](<Home>)
-
-## Required
 - [Project Overview & Goals](<Project Overview & Goals>)
 - [Team Standards for Development](<Team Standards for Development>)
 - [Requirements & Scope](<Requirements & Scope>)
@@ -36,8 +30,6 @@ _Owner: TBD | Last updated: 2026-01-09 | Status: Draft_
 - [Decision Log (short design notes)](<Decision Log (short design notes)>)
 - [Release Plan & Notes (milestones/demos)](<Release Plan & Notes (milestones - demos)>)
 - [Handoff, Reflection, and Future Work](<Handoff, Reflection, and Future Work>)
-
-## Recommended
 - [Your Choice – whatever makes sense for your project.](<Your Choice – whatever makes sense for your project.>)
 - [Assumptions, Dependencies, Constraints](<Assumptions, Dependencies, Constraints>)
 - [Risk Register & Mitigations](<Risk Register & Mitigations>)
