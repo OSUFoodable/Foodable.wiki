@@ -1,21 +1,22 @@
 _Owner: TBD | Last updated: 2026-01-09 | Status: Draft_
 
 # Start Here
-This wiki is the **single source of truth** for the project. Keep this Home page current; everything else hangs off it.
 <table>
   <tr>
     <td>
 
-## Tips that keep wikis useful:
-- One-page "Start Here" stays current; everything else hangs off it.
-- Owners + "Last updated" at the top of each page.
-- Link to single source of truth (boards, repos, dashboards) – don't duplicate anything.
-- Short ADRs, often – Architecture Decision Records (ADRs) tiny notes that capture an important technical decision, the context, and the consequences. 5–10 minutes each saves hours later.
-- Links to demo scripts – double as acceptance tests and presentation prep.
+## What is Foodable?
+- Simplyify the process of finding healthy, affordable foods while leveraging the power of AI to assist users in making better dietary choices.
+- Easily discover nutritious and budget-friendly products in their local area.
+- Access real-time nutritional information powered by AI for informed decision-making.
+- Create, customize, and manage grocery lists that are aligned with their health goals and shopping preferences.
+- Share recipes and grocery lists within a community, fostering a collaborative and educational environment around food and nutrition.
+- Integrate AI to automate routine tasks, like generating grocery lists, reducing the time spent on meal planning and shopping.
+- Build a social network where users can engage with others through public profiles, sharing, following, and interacting with like-minded individuals.
 
     </td>
     <td align="right">
-      <img src="Wiki-Scholars.png" alt="Wiki Scholars" width="1000">
+      <img src="https://eecs.engineering.oregonstate.edu/capstone/submission/images/fNjkKYZiifLnc0uR" alt="Foodable Logo" width="1000">
     </td>
   </tr>
 </table>
