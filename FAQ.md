@@ -9,17 +9,17 @@ Status: Complete
 ## Purpose
 The purpose of Foodable is to simplify how people find, understand, and plan food choices by combining searchable food information, AI-assisted nutritional insights, and easy-to-use grocery list management in one application. The goal is to reduce the time and effort users spend on meal planning while supporting healthier and more informed decisions.
 
-# Questions
+## Questions
 
-*What is Foodable?*
+### *What is Foodable?*
 
 Foodable is a web application that helps users discover healthier food options, understand nutrition with AI assistance, and organize grocery lists in one place.
 
-Do I need an account to use Foodable?
+### *Do I need an account to use Foodable?*
 
 Yes. Users must create an account and log in to save grocery lists, access personalized features, and participate in the community.
 
-How does the AI nutritional information work?
+### *How does the AI nutritional information work?*
 
 Foodable uses an AI service to generate nutritional summaries based on food data and user input. These summaries are intended to support informed decision making and are not a replacement for professional advice.
 
