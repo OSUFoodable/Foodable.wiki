@@ -23,18 +23,18 @@ Yes. Users must create an account and log in to save grocery lists, access perso
 
 Foodable uses an AI service to generate nutritional summaries based on food data and user input. These summaries are intended to support informed decision making and are not a replacement for professional advice.
 
-Can I save and edit grocery lists?
+### *Can I save and edit grocery lists?*
 
 Yes. Users can create, edit, and save grocery lists that persist across sessions while logged into their account.
 
-Does Foodable support dietary preferences or allergies?
+### *Does Foodable support dietary preferences or allergies?*
 
 Basic dietary preferences and allergy considerations are supported through AI-assisted summaries and grocery list generation, depending on the feature being used.
 
-Is my data private?
+### *Is my data private?*
 
 User data is tied to authenticated accounts and stored securely. Users can only access their own grocery lists and account information.
 
-Is Foodable free to use?
+### *Is Foodable free to use?*
 
 Foodable is currently offered as a free application during development and evaluation.
