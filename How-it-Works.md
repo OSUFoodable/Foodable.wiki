@@ -11,7 +11,7 @@ Details on the ideas behind the code; keep it digestible and link to deeper reso
 ## Key algorithms / flows
 - React Context for User Authentication: We use the React createContext() API. It provides authentication-related state and functions through the Context Provider, allowing a user to stay logged in even with a refresh or switching pages. The Authentication Context contains a user, idToken, and accessToken for authentication and for retrieving user data stored in the DB.
 
-Additionally, there are three essential functions used for authentication purposes. useEffect hook will check localStorage for authentication tokens to restore previous user, helps avoid unnecessary user login. The login() function decodes the token to assign user and logout() to remove user to revoke access to sensitive user info.
+  Additionally, there are three essential functions used for authentication purposes. useEffect hook will check localStorage for authentication tokens to restore previous user, helps avoid unnecessary user login. The login() function decodes the token to assign user and logout() to remove user to revoke access to sensitive user info.
 
 
 ## Why this design
