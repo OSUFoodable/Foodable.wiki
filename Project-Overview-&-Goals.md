@@ -16,7 +16,8 @@ _Owner: TBD | Last updated: 2026-01-09 | Status: Draft_
 
 ## Short demo checklist
 - User can create an account and log in
-- User can search for food items and view AI-generated nutritional summaries
+- User can search for food items
+- User can view AI-generated grocery list depending on their dietary restrictions and nutritional goals
 - User can create, save, and reload grocery lists
 - User data persists across selections
 
