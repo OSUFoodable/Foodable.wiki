@@ -13,6 +13,9 @@
 - [Release Plan & Notes (milestones/demos)](<Release Plan & Notes (milestones - demos)>)
 - [Handoff, Reflection, and Future Work](<Handoff, Reflection, and Future Work>)
 
+## Aditional
+- [Assumptions, Dependencies, Constraints](<Assumptions, Dependencies, Constraints>)
+
 ## Recommended
 - [Your Choice – whatever makes sense for your project.](<Your Choice – whatever makes sense for your project.>)
 - [Assumptions, Dependencies, Constraints](<Assumptions, Dependencies, Constraints>)
