@@ -15,6 +15,7 @@
 
 ## Aditional
 - [Assumptions, Dependencies, Constraints](<Assumptions, Dependencies, Constraints>)
+- [How it Works](<How it Works>)
 
 ## Recommended
 - [Your Choice – whatever makes sense for your project.](<Your Choice – whatever makes sense for your project.>)
