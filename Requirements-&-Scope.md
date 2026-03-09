@@ -1,49 +1,104 @@
-_Owner: TBD | Last updated: 2026-01-09 | Status: Draft_
-
 # Requirements & Scope
 
-> Your key project requirements in condensed form. Include any important user stories, features or detailed specifications, metrics (e.g., responsiveness, reliability, projected number of users), project risks, plus links to important resources (Requirements Doc). Keeps the project feasible and ties testing back to intent.
+> This page summarizes the key requirements and scope of the Foodable project. It provides a high-level description of system functionality, performance expectations, and feature boundaries. These requirements guide development decisions and help align implementation with project goals.
 
-## Condensed requirements
-### Functional requirements
-1. Discover nutritious and budget-friendly products in their local area
-2. Nutritional information powered by AI
-3. Create, customize, and manage grocery lists that are aligned with their health goals and shopping preferences
-4. Share recipes and grocery lists within a community
-5. AI generating grocery lists
-6. AI reducing time spent on meal planning / shopping
-7. Build a social network
-8. Authentication / public profile
+---
 
-### Non-functional requirements (metrics)
-- Responsiveness: Page should load in under 3 seconds
-- Reliability: 99.9% uptime, grocery list must persist even if the browser refreshes.
-- Scale / projected users: The application and the AI assistant should handle hundreds of users simultaneously.
-- Security baseline: All user data, including login info must be properly encrypted, even during transmission of data.
+# Condensed Requirements
 
-## Key user stories
-1. As a new user, I want to sign up and create a profile so that I can receive tailored food recommendations.
-2. As a user, I want to search for foods so that I can find healthy options within my budget.
-3. As a user, I want to build a grocery list manually or through the chatbot so that I can save time and stay organized.
-4. As a user, I want to explore community recipes so that I can find new meal ideas.
-5. As a user, I want to share my grocery list(s) or recipe(s) so that I can connect with others who have similar goals.
-6. As a user, I want to view nutritional summaries and affordability scores so that I can make informed purchasing decisions.
-7. As a user, I want to troubleshoot login or saving issues so that I can resolve problems without contacting support.
+## Functional Requirements
 
-## Scope
-### In-scope (this term)
-- AI Powered Search
-- Grocery List Builder
-- Recipe Sharing
-- Community Interaction
-- Budget Friendly Recommendations
+1. Users can create an account and authenticate using AWS Cognito.
+2. Users can search for foods and view nutrition information using the USDA FoodData Central API.
+3. Users can manage pantry ingredients by adding, editing, and deleting items.
+4. Users can create, edit, view, and delete recipes.
+5. Users can generate grocery lists using an AI assistant.
+6. Users can save generated grocery lists to their account.
+7. Users can configure dietary preferences (e.g., vegetarian, vegan, pescatarian).
+8. Users can create and view community posts related to recipes and food planning.
 
-### Out-of-scope
-- Foodable will not provide medical advice.
-- Foodable will not process payments.
-- Foodable will not deliver groceries.
-- Foodable will not recommend specific brands for sponsorship purposes
+---
 
-## Project risks (high-level)
-- Risk: TBD → Mitigation: see [Risk Register & Mitigations](<Risk Register & Mitigations>)
+## Non-Functional Requirements (Metrics)
 
+- **Responsiveness**  
+  Core pages should load within approximately **3 seconds** under normal conditions.
+
+- **Reliability**  
+  User data such as ingredients, recipes, and grocery lists must persist in the database and remain available after page refresh.
+
+- **Scalability**  
+  The application should support **hundreds of users** performing basic operations simultaneously.
+
+- **Security Baseline**  
+  - Authentication is handled through **AWS Cognito**.  
+  - Tokens are stored securely in the browser.  
+  - API communication occurs over **HTTPS**.
+
+---
+
+# Key User Stories
+
+1. **Account Creation**  
+   As a new user, I want to create an account and log in so that my food data and preferences are saved.
+
+2. **Food Discovery**  
+   As a user, I want to search for foods and view nutrition data so that I can make informed dietary decisions.
+
+3. **Pantry Management**  
+   As a user, I want to manage my pantry ingredients so that I can track what food I already have available.
+
+4. **Recipe Management**  
+   As a user, I want to create and manage recipes so that I can organize meals I regularly cook.
+
+5. **AI Grocery List Generation**  
+   As a user, I want the AI assistant to generate grocery lists from meal ideas so that I can reduce time spent planning meals.
+
+6. **Save Grocery Lists**  
+   As a user, I want to save generated grocery lists so that I can reuse them later.
+
+7. **Community Interaction**  
+   As a user, I want to view and create posts so that I can share food ideas with other users.
+
+---
+
+# Scope
+
+## In-Scope (This Term)
+
+The following functionality is included in the current project scope:
+
+- User authentication with AWS Cognito
+- Food search using USDA FoodData Central API
+- Ingredient and pantry management
+- Recipe creation and management
+- Grocery list generation with AI
+- Saving grocery lists to MongoDB
+- Basic community posting system
+- Diet preference configuration
+
+---
+
+## Out-of-Scope
+
+The following features are not included in the current project scope:
+
+- Medical or nutritional advice
+- Grocery purchasing or payment processing
+- Grocery delivery services
+- Real-time chat between users
+- Sponsored product recommendations
+
+---
+
+# Project Risks (High-Level)
+
+| Risk | Description | Mitigation |
+|-----|-----|-----|
+| AI API Costs | The OpenAI API has usage costs that may increase with traffic. | AI features may be disabled in public demo deployments. |
+| External API Availability | USDA or OpenAI APIs may experience downtime. | Application features degrade gracefully if APIs fail. |
+| Deployment Complexity | Full-stack deployment with environment variables can be complex. | Docker container and deployment documentation provided. |
+| Authentication Integration | Misconfiguration of Cognito may cause login issues. | Use tested AuthContext implementation and environment configuration. |
+
+See also:  
+[Risk Register & Mitigations](<Risk Register & Mitigations>)
