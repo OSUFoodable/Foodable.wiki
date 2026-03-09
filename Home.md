@@ -8,7 +8,6 @@ _Owner: TBD | Last updated: 2026-01-09 | Status: Draft_
 ## What is Foodable?
 - Simplyify the process of finding healthy, affordable foods while leveraging the power of AI to assist users in making better dietary choices.
 - Easily discover nutritious and budget-friendly products in their local area.
-- Access real-time nutritional information powered by AI for informed decision-making.
 - Create, customize, and manage grocery lists that are aligned with their health goals and shopping preferences.
 - Share recipes and grocery lists within a community, fostering a collaborative and educational environment around food and nutrition.
 - Integrate AI to automate routine tasks, like generating grocery lists, reducing the time spent on meal planning and shopping.
