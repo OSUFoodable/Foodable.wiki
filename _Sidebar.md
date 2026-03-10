@@ -17,6 +17,7 @@
 - [Assumptions, Dependencies, Constraints](<Assumptions, Dependencies, Constraints>)
 - [How it Works](<How it Works>)
 - [Glossary](<Glossary>)
+- [User Guide](<User Guide>)
 
 ## Recommended
 - [Your Choice – whatever makes sense for your project.](<Your Choice – whatever makes sense for your project.>)
